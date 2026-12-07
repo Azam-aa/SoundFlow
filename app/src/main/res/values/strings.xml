@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SoundFlow</string>
+    <string name="channel_changes">Sound profile changes</string>
+    <string name="channel_changes_desc">Quiet notice when SoundFlow changes your sound profile</string>
+    <string name="channel_problems">Problems</string>
+    <string name="channel_problems_desc">Shown when a scheduled change could not be applied</string>
+</resources>
